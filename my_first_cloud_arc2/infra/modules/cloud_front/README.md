@@ -1,0 +1,1 @@
+The cloudFront for S3 to increase security and allow global access. 
